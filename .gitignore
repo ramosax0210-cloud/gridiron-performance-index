@@ -1,0 +1,5 @@
+data/raw/
+build/*.parquet
+build/*_out.json
+build/qb_overrides.json
+__pycache__/
